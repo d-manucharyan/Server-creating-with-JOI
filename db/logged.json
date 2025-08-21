@@ -5,4 +5,11 @@
     "role": "user",
     "email": "charlie.brown@example.com"
   }
+  ,
+  {
+    "id": 4,
+    "name": "Diana Miller",
+    "role": "admin",
+    "email": "diana.miller@example.com"
+  }
 ]

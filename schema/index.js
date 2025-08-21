@@ -10,6 +10,10 @@ const schema = Joi.object({
         .min(18)
         .max(65)
         .required(),
+    role: Joi
+        .string()
+        .valid('admin', 'user')
+        .required(),
     password: Joi
         .string()
         .pattern(new RegExp('^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^&*-.]).{8,}$'))
