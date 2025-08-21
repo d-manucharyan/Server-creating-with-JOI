@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Mouse",
+    "price": 19.99,
+    "description": "A sleek wireless mouse with ergonomic design and long battery life."
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Keyboard",
+    "price": 59.99,
+    "description": "Durable mechanical keyboard with customizable RGB backlighting."
+  },
+  {
+    "id": 3,
+    "name": "Gaming Headset",
+    "price": 39.99,
+    "description": "Comfortable over-ear headset with noise-cancelling microphone."
+  },
+  {
+    "id": 4,
+    "name": "USB-C Charger",
+    "price": 14.99,
+    "description": "Fast-charging USB-C wall adapter with 20W output."
+  },
+  {
+    "id": 5,
+    "name": "Smartphone Stand",
+    "price": 9.99,
+    "description": "Adjustable aluminum stand for smartphones and tablets."
+  },
+  {
+    "id": 6,
+    "name": "Portable SSD 1TB",
+    "price": 129.99,
+    "description": "High-speed external solid state drive for fast file transfers."
+  },
+  {
+    "id": 7,
+    "name": "Bluetooth Speaker",
+    "price": 34.99,
+    "description": "Compact speaker with deep bass and 12-hour battery life."
+  },
+  {
+    "id": 8,
+    "name": "Smartwatch",
+    "price": 149.99,
+    "description": "Water-resistant smartwatch with fitness tracking and notifications."
+  },
+  {
+    "id": 9,
+    "name": "Laptop Cooling Pad",
+    "price": 24.99,
+    "description": "Dual-fan cooling pad to prevent laptop overheating."
+  },
+  {
+    "id": 10,
+    "name": "HD Webcam",
+    "price": 49.99,
+    "description": "1080p webcam with autofocus and built-in microphone."
+  }
+]

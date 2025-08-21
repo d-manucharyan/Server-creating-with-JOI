@@ -4,139 +4,159 @@
     "name": "Alice Johnson",
     "age": 28,
     "email": "alice.johnson@example.com",
-    "password": "pass1234"
+    "password": "pass1234",
+    "role": "admin"
   },
   {
     "id": 2,
     "name": "Bob Smith",
     "age": 34,
     "email": "bob.smith@example.com",
-    "password": "bobPass2023"
+    "password": "bobPass2023",
+    "role": "user"
   },
   {
     "id": 3,
     "name": "Charlie Brown",
     "age": 25,
     "email": "charlie.brown@example.com",
-    "password": "charlie321"
+    "password": "charlie321",
+    "role": "user"
   },
   {
     "id": 4,
     "name": "Diana Miller",
     "age": 42,
     "email": "diana.miller@example.com",
-    "password": "dmPass456"
+    "password": "dmPass456",
+    "role": "admin"
   },
   {
     "id": 5,
     "name": "Grigor",
     "age": 24,
     "email": "grigor@gmail.com",
-    "password": "grig2000"
+    "password": "grig2000",
+    "role": "user"
   },
   {
     "id": 6,
     "name": "Fiona Wilson",
     "age": 27,
     "email": "fiona.wilson@example.com",
-    "password": "fionaPass"
+    "password": "fionaPass",
+    "role": "user"
   },
   {
     "id": 7,
     "name": "George Taylor",
     "age": 39,
     "email": "george.taylor@example.com",
-    "password": "gtPass2024"
+    "password": "gtPass2024",
+    "role": "user"
   },
   {
     "id": 8,
     "name": "Hannah White",
     "age": 22,
     "email": "hannah.white@example.com",
-    "password": "hannah2025"
+    "password": "hannah2025",
+    "role": "user"
   },
   {
     "id": 9,
     "name": "Ian Thomas",
     "age": 36,
     "email": "ian.thomas@example.com",
-    "password": "ianTpass"
+    "password": "ianTpass",
+    "role": "user"
   },
   {
     "id": 10,
     "name": "Julia Martinez",
     "age": 29,
     "email": "julia.martinez@example.com",
-    "password": "jmPass88"
+    "password": "jmPass88",
+    "role": "user"
   },
   {
     "id": 11,
     "name": "Kevin Moore",
     "age": 33,
     "email": "kevin.moore@example.com",
-    "password": "kevinM333"
+    "password": "kevinM333",
+    "role": "user"
   },
   {
     "id": 12,
     "name": "Laura Anderson",
     "age": 26,
     "email": "laura.anderson@example.com",
-    "password": "lauraPass"
+    "password": "lauraPass",
+    "role": "user"
   },
   {
     "id": 13,
     "name": "Michael Lee",
     "age": 41,
     "email": "michael.lee@example.com",
-    "password": "mikePass"
+    "password": "mikePass",
+    "role": "admin"
   },
   {
     "id": 14,
     "name": "Nina Perez",
     "age": 35,
     "email": "nina.perez@example.com",
-    "password": "ninaSecure"
+    "password": "ninaSecure",
+    "role": "user"
   },
   {
     "id": 15,
     "name": "Oscar Hall",
     "age": 23,
     "email": "oscar.hall@example.com",
-    "password": "oscar123"
+    "password": "oscar123",
+    "role": "user"
   },
   {
     "id": 16,
     "name": "Paula Scott",
     "age": 38,
     "email": "paula.scott@example.com",
-    "password": "paulaPass88"
+    "password": "paulaPass88",
+    "role": "user"
   },
   {
     "id": 17,
     "name": "Quinn Adams",
     "age": 24,
     "email": "quinn.adams@example.com",
-    "password": "quinn2024"
+    "password": "quinn2024",
+    "role": "user"
   },
   {
     "id": 18,
     "name": "Ryan Carter",
     "age": 37,
     "email": "ryan.carter@example.com",
-    "password": "ryanPass"
+    "password": "ryanPass",
+    "role": "user"
   },
   {
     "id": 19,
     "name": "Sophie Green",
     "age": 30,
     "email": "sophie.green@example.com",
-    "password": "sophie888"
+    "password": "sophie888",
+    "role": "user"
   },
   {
     "id": 20,
     "name": "Thomas Baker",
     "age": 32,
     "email": "thomas.baker@example.com",
-    "password": "thomasPass"
+    "password": "thomasPass",
+    "role": "user"
   }
 ]

@@ -10,7 +10,7 @@ regRouter.post('/register', readData, nameUpperCase, checkEmail, async (req, res
     try {
         const { users } = res.locals
         const validated = await schema.validateAsync(req.body)
-        validated.id = users.length + 1
+        validated.id = users.at(-1).id + 1  
         users.push(validated)
         await fs.unlink(path.join(__dirname, '..', 'db', 'users.json'))
         await fs.appendFile(path.join(__dirname, '..', 'db', 'users.json'), JSON.stringify(users, null, 2))
@@ -27,6 +27,8 @@ regRouter.post('/login', readData, readLoggedData, checkLogin, async (req, res) 
     if (!user) return res.status(401).json({ error: "User not found" });
     const loggedUser = {
         id: user.id,
+        name: user.name,
+        role: user.role,
         email: req.body.email
     }
     loggedUsers.push(loggedUser)
