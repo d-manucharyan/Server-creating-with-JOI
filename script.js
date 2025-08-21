@@ -1,11 +1,7 @@
 require('dotenv').config()
 const express = require('express')
-const { homeRouter } = require('./routes/homepage')
-const { usersRouter } = require('./routes/users')
-const { regRouter } = require('./routes/register')
-const { deleteRouter } = require('./routes/delete')
-const { productRouter } = require('./routes/productRouter')
-const { changeProdRouter } = require('./routes/changeProdRouter')
+const { homeRouter, usersRouter, regRouter, deleteRouter, productRouter, changeProdRouter } = require('./routes')
+
 const app = express()
 
 app.use(express.static('pages'))
